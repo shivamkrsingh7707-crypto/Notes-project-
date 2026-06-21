@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../models/note.dart';
-import '../../repositories/note_repository.dart';
+import '../models/note.dart';
+import '../repositories/note_repository.dart';
 
 class NoteNotifier extends StateNotifier<AsyncValue<List<Note>>> {
   final NoteRepository _repository;

@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../models/folder.dart';
-import '../../repositories/folder_repository.dart';
+import '../models/folder.dart';
+import '../repositories/folder_repository.dart';
 
 class FolderNotifier extends StateNotifier<AsyncValue<List<Folder>>> {
   final FolderRepository _repository;

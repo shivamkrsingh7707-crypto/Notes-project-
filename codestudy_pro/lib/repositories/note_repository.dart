@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../database/database_helper.dart';
-import '../../models/note.dart';
+import '../core/database/database_helper.dart';
+import '../models/note.dart';
 
 class NoteRepository {
   Future<List<Note>> getAllNotes({String? type}) async {

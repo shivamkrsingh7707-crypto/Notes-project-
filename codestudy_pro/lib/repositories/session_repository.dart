@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../database/database_helper.dart';
-import '../../models/session.dart';
+import '../core/database/database_helper.dart';
+import '../models/session.dart';
 
 class SessionRepository {
   Future<List<StudySession>> getStudySessions() async {

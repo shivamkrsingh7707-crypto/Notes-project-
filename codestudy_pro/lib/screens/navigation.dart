@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:animations/animations.dart';
 import '../providers/theme_provider.dart';
+import '../providers/navigation_provider.dart';
 import '../core/theme/app_theme.dart';
 import '../screens/dashboard/dashboard_screen.dart';
 import '../screens/study_notes/study_notes_screen.dart';
@@ -9,9 +10,6 @@ import '../screens/coding_notes/coding_notes_screen.dart';
 import '../screens/productivity/productivity_screen.dart';
 import '../screens/settings/settings_screen.dart';
 import '../core/constants/app_strings.dart';
-
-final currentPageProvider = StateProvider<int>((ref) => 0);
-final isDrawerOpenProvider = StateProvider<bool>((ref) => false);
 
 class AppNavigation extends ConsumerStatefulWidget {
   const AppNavigation({super.key});

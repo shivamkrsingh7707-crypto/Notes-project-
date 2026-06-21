@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../models/session.dart';
-import '../../repositories/session_repository.dart';
+import '../models/session.dart';
+import '../repositories/session_repository.dart';
 
 final studySessionsProvider = FutureProvider<List<StudySession>>((ref) async {
   final repository = ref.watch(sessionRepositoryProvider);

@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../database/database_helper.dart';
-import '../../models/folder.dart';
+import '../core/database/database_helper.dart';
+import '../models/folder.dart';
 
 class FolderRepository {
   Future<List<Folder>> getAllFolders({String? type}) async {

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../providers/theme_provider.dart';
 import '../../core/theme/app_theme.dart';
+import '../navigation.dart' show AppNavigation;
 
 class AuthScreen extends ConsumerStatefulWidget {
   const AuthScreen({super.key});
@@ -277,6 +278,6 @@ class _AppShell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const SizedBox(); // Placeholder - will be replaced by AppNavigation
+    return const AppNavigation();
   }
 }

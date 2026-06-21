@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../models/task.dart';
-import '../../repositories/task_repository.dart';
+import '../models/task.dart';
+import '../repositories/task_repository.dart';
 
 class TaskNotifier extends StateNotifier<AsyncValue<List<Task>>> {
   final TaskRepository _repository;

@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../database/database_helper.dart';
-import '../../models/task.dart';
+import '../core/database/database_helper.dart';
+import '../models/task.dart';
 
 class TaskRepository {
   Future<List<Task>> getAllTasks() async {

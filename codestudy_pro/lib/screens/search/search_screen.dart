@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../providers/note_provider.dart';
-import '../models/note.dart';
-import 'study_notes/note_editor_screen.dart';
+import '../../providers/note_provider.dart';
+import '../../models/note.dart';
+import '../study_notes/note_editor_screen.dart';
 
 class SearchScreen extends ConsumerStatefulWidget {
   const SearchScreen({super.key});
@@ -39,7 +39,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                   prefixIcon: const Icon(Icons.search),
                   suffixIcon: _searchController.text.isNotEmpty
                       ? IconButton(
-                          onIcon: const Icon(Icons.close),
+                          icon: const Icon(Icons.close),
                           onPressed: () {
                             _searchController.clear();
                             ref.read(searchProvider.notifier).state = '';
